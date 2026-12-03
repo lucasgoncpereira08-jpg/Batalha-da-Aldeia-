@@ -1,0 +1,103 @@
+*{
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "MinhaFonte";
+    src: url("../fonte/FAST BLAZE.otf");
+}
+
+body{
+    margin: 0;
+    background-color: #FFE5CD;
+    padding-top: 150px;
+}
+
+
+.topo{
+    height: 150px;
+    font-family: "MinhaFonte";
+    color: white;
+    font-size: clamp(10px, 2vw, 30px);
+    -webkit-text-stroke: 2px black;
+    text-shadow: 4px 4px 0 black;
+    background-color: #FF9432;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 10px 1%;
+    gap: 25px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.topo a{
+    text-decoration: none;
+    color: white;
+}
+
+.topo a:hover{
+    filter: invert(1);
+    color: #FFE5CD
+}
+
+.logoimg{
+    width: 150px;
+}
+.videos-section{
+    background:#e6d1b8;
+    padding:40px;
+}
+
+.videos-grid{
+    display:grid;
+
+    /* 2 colunas */
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+}
+
+.video-card{
+    cursor:pointer;
+}
+
+.thumb{
+    width:100%;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+/* efeito hover */
+.thumb:hover{
+    transform:scale(1.02);
+}
+
+.video-card h2{
+    font-size:22px;
+    margin-top:15px;
+    font-weight:500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.video-card p{
+    color:#666;
+    font-size:18px;
+    margin-top:10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+@media(max-width:900px){
+
+    .videos-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+.thumb{
+    aspect-ratio:16/9;
+    object-fit:cover;
+}

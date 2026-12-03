@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #FFE5CD 0%, #FF9432 100%);
+    font-family: Georgia, 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Container do Card Principal */
+.form-container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #FFF2E5;
+    border-radius: 35px;
+    border: 3px solid #FF9432;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Laranja com Logo */
+.form-header {
+    background-color: #FF9432;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-logo {
+    max-width: 120px;
+    height: auto;
+    display: block;
+}
+
+/* Corpo do Formulário */
+.form-body {
+    padding: 35px 30px;
+}
+
+.form-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #000;
+    text-align: center;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+}
+
+/* Grupos de Inputs com Linha Sublinhada */
+.input-line-group {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.input-line-group label {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #000;
+    white-space: nowrap;
+}
+
+.input-line-group input[type="text"] {
+    flex: 1;
+    border: none;
+    border-bottom: 1px dashed #000;
+    background: transparent;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.1rem;
+    color: #000;
+    outline: none;
+    padding: 2px 5px;
+}
+
+/* Customização do Input de Arquivo */
+.file-group input[type="file"] {
+    display: none;
+}
+
+.btn-file {
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #000;
+    transition: color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-file:hover {
+    color: #FF9432;
+    transform: scale(1.03);
+}
+
+/* Input de Data */
+.date-group input {
+    max-width: 140px;
+    text-align: center;
+}
+
+/* Botões de Ação */
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.btn-action {
+    background: none;
+    border: none;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-action:hover {
+    color: #FF9432;
+    transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .form-container {
+        border-radius: 25px;
+    }
+
+    .form-body {
+        padding: 25px 20px;
+    }
+
+    .form-title {
+        font-size: 1.5rem;
+    }
+}

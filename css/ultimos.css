@@ -1,0 +1,95 @@
+*{
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "MinhaFonte";
+    src: url("../fonte/FAST BLAZE.otf");
+}
+
+body{
+    margin: 0;
+    background-color: #FFE5CD;
+    padding-top: 150px;
+}
+
+
+.topo{
+    height: 150px;
+    font-family: "MinhaFonte";
+    color: white;
+    font-size: clamp(10px, 2vw, 30px);
+    -webkit-text-stroke: 2px black;
+    text-shadow: 4px 4px 0 black;
+    background-color: #FF9432;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 10px 1%;
+    gap: 25px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.topo a{
+    text-decoration: none;
+    color: white;
+}
+
+.topo a:hover{
+    filter: invert(1);
+    color: #FFE5CD
+}
+
+.logoimg{
+    width: 150px;
+}
+.todoscampeoes{
+    background:#FFE5CD;
+    padding:40px 0;
+}
+
+.campeoes{
+    display:flex;
+    align-items:flex-start;
+    padding:40px 60px;
+    border-top:1px solid #c7b299;
+}
+
+.coluna-img{
+    width: 320px;     
+    min-width: 320px; 
+}
+
+.imgcampeoes{
+    width: 100%;
+    height: 260px;        
+    object-fit: cover;    
+    border-radius: 25px;
+}
+
+.coluna-info{
+    width:40%;
+    padding-left: 40px;
+}
+
+.coluna-info h1{
+    font-size:40px;
+    font-weight:500;
+}
+
+.coluna-chave{
+    width: 35%;
+    margin-left: auto;
+}
+
+.coluna-chave h2{
+    text-align: center;
+    font-size:28px;
+    font-weight:500;
+    line-height:1.5;
+}

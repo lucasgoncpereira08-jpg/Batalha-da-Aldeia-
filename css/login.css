@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #FFE5CD 0%, #FF9432 100%);
+    font-family: Georgia, 'Times New Roman', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Botão Voltar no canto superior esquerdo */
+.btn-voltar {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #000;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.btn-voltar .seta {
+    color: #FF9432;
+    font-size: 2.2rem;
+}
+
+.btn-voltar:hover {
+    transform: translateX(-5px);
+}
+
+/* Estrutura principal do Card */
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    background-color: #FFF8F0;
+    border-radius: 40px;
+    border: 3px solid #FF9432;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Topo do Card */
+.login-header {
+    background-color: #FF9432;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-logo {
+    max-width: 130px;
+    height: auto;
+    display: block;
+}
+
+/* Corpo do Formulário */
+.login-body {
+    padding: 30px 40px 40px 40px;
+    text-align: center;
+}
+
+.login-title {
+    font-size: 2rem;
+    color: #000;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Inputs de Texto */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    background-color: #FFC085;
+    border-radius: 30px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.2rem;
+    color: #000;
+    text-align: center;
+    outline: none;
+    transition: background-color 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: #8C532B;
+    opacity: 0.8;
+}
+
+.input-group input:focus {
+    background-color: #FFAE63;
+}
+
+/* Botão Entrar */
+.btn-entrar {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    background-color: #FF9432;
+    border-radius: 30px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.3rem;
+    color: #FFF;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-entrar:hover {
+    background-color: #E87E1D;
+    transform: scale(1.02);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .btn-voltar {
+        top: 20px;
+        left: 20px;
+        font-size: 1.4rem;
+    }
+
+    .login-container {
+        width: 90%;
+        border-radius: 30px;
+    }
+
+    .login-body {
+        padding: 25px 20px 30px 20px;
+    }
+}

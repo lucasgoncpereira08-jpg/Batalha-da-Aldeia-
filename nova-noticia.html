@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Notícia - Batalha da Aldeia</title>
+    <link rel="shortcut icon" href="/imgs/icon.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="/css/nova-noticia.css">
+</head>
+<body>
+
+    <div class="form-container">
+        
+        <!-- Header Laranja com Logo -->
+        <header class="form-header">
+            <img src="/imgs/logo.png" alt="Logo Batalha da Aldeia" class="form-logo">
+        </header>
+
+        <!-- Corpo do Formulário -->
+        <main class="form-body">
+            <h1 class="form-title">NOVA NOTÍCIA</h1>
+
+            <form action="#" method="POST" enctype="multipart/form-data" class="news-form">
+                
+                <div class="input-line-group">
+                    <label for="titulo">Título:</label>
+                    <input type="text" id="titulo" name="titulo" required>
+                </div>
+
+                <div class="input-line-group">
+                    <label for="resumo">Resumo:</label>
+                    <input type="text" id="resumo" name="resumo" required>
+                </div>
+
+                <div class="input-line-group">
+                    <label for="conteudo">Conteúdo:</label>
+                    <input type="text" id="conteudo" name="conteudo" required>
+                </div>
+
+                <div class="input-line-group file-group">
+                    <label for="imagem">Imagem:</label>
+                    <label for="imagem" class="btn-file">[ Escolher arquivo ]</label>
+                    <input type="file" id="imagem" name="imagem" accept="image/*">
+                </div>
+
+                <div class="input-line-group date-group">
+                    <label for="data">Data:</label>
+                    <input type="text" id="data" name="data" placeholder="__ / __ / ____" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-action">[ Publicar ]</button>
+                    <a href="admin.html" class="btn-action logout">[Sair]</a>
+                </div>
+
+            </form>
+        </main>
+
+    </div>
+
+    <script>
+        // Redireciona de volta para o admin ao clicar em Publicar
+        document.querySelector('.news-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            window.location.href = 'admin.html';
+        });
+    </script>
+
+</body>
+</html>

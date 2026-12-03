@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo - Batalha da Aldeia</title>
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+
+    <!-- Container do Painel -->
+    <div class="admin-container">
+        
+        <!-- Topo Laranja com a Logo -->
+        <header class="admin-header">
+            <img src="/imgs/logo.png" alt="Logo Batalha da Aldeia" class="admin-logo">
+        </header>
+
+        <!-- Conteúdo do Painel -->
+        <main class="admin-body">
+            
+            <h1 class="admin-title">PAINEL ADMINISTRATIVO</h1>
+            <p class="welcome-text">Bem-vindo, Administrador!</p>
+
+            <!-- Botão para Adicionar Nova Notícia -->
+            <div class="action-add">
+                <a href="nova-noticia.html" class="btn-action">[ + Nova Notícia ]</a>
+            </div>
+
+            <hr class="divider">
+
+            <!-- Lista de Notícias Publicadas -->
+            <section class="news-section">
+                <h2 class="section-title">NOTÍCIAS PUBLICADAS</h2>
+
+                <!-- Item de Notícia 1 -->
+                <article class="news-item">
+                    <div class="news-info">
+                        <span class="news-icon">📰</span>
+                        <div class="news-details">
+                            <p class="news-title-text">Segundo Trio da BDA 10 anos é anunciado!!</p>
+                            <span class="news-date">26/07/2026</span>
+                        </div>
+                    </div>
+                    <div class="news-actions">
+                        <a href="#" class="btn-action">[Editar]</a>
+                        <a href="#" class="btn-action">[Excluir]</a>
+                    </div>
+                </article>
+
+                <hr class="divider">
+
+                <!-- Item de Notícia 2 -->
+                <article class="news-item">
+                    <div class="news-info">
+                        <span class="news-icon">📰</span>
+                        <div class="news-details">
+                            <p class="news-title-text">Segundo Trio da BDA 10 anos é anunciado!!</p>
+                            <span class="news-date">26/07/2026</span>
+                        </div>
+                    </div>
+                    <div class="news-actions">
+                        <a href="#" class="btn-action">[Editar]</a>
+                        <a href="#" class="btn-action">[Excluir]</a>
+                    </div>
+                </article>
+
+            </section>
+
+            <hr class="divider">
+
+            <!-- Botão Sair -->
+            <div class="logout-container">
+                <a href="login.html" class="btn-action logout">[Sair]</a>
+            </div>
+
+        </main>
+
+    </div>
+<script src="/js/script.js"></script>
+</body>
+</html>
